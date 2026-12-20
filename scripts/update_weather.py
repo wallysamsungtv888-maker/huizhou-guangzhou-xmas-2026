@@ -170,7 +170,7 @@ def main():
         r = render(s)
         li = re.sub(r'<use href="#wx-[a-z]+"/>', f'<use href="#wx-{r["icon"]}"/>', li, count=1)
         li = re.sub(r'<span class="wx-t">.*?</span>', f'<span class="wx-t">{r["t"]}</span>', li, count=1, flags=re.S)
-        li = re.sub(r'<span class="wx-c">.*?</span>', f'<span class="wx-c">{r["c"]}</span>', li, count=1, flags=re.S)
+        li = re.sub(r'<span class="wx-c">(?:[^<]|<span[^>]*>.*?</span>)*</span>', f'<span class="wx-c">{r["c"]}</span>', li, count=1, flags=re.S)
         li = re.sub(r'<span class="wx-tip">.*?</span>', f'<span class="wx-tip">{r["tip"]}</span>', li, count=1, flags=re.S)
         return li
 
