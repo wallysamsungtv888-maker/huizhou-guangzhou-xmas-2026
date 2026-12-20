@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light only">
+  <title>惠州・廣州五天四夜聖誕之旅（25/12 – 29/12）</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <!-- Reusable Weather SVG Symbols -->
+  <svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+    <symbol id="wx-sun" viewBox="0 0 36 36">
+      <circle cx="18" cy="18" r="7.5" fill="#F2AE30"/>
+      <g stroke="#E3971E" stroke-width="2.2" stroke-linecap="round">
+        <line x1="18" y1="4" x2="18" y2="7.5"/><line x1="18" y1="28.5" x2="18" y2="32"/>
+        <line x1="4" y1="18" x2="7.5" y2="18"/><line x1="28.5" y1="18" x2="32" y2="18"/>
+        <line x1="8.1" y1="8.1" x2="10.6" y2="10.6"/><line x1="25.4" y1="25.4" x2="27.9" y2="27.9"/>
+        <line x1="27.9" y1="8.1" x2="25.4" y2="10.6"/><line x1="10.6" y1="25.4" x2="8.1" y2="27.9"/>
+      </g>
+    </symbol>
+    <symbol id="wx-cloudy" viewBox="0 0 36 36">
+      <circle cx="13.5" cy="13.5" r="5.5" fill="#F2AE30"/>
+      <path d="M12.5,27.5 H26.5 A5,5 0 0 0 26.8,17.5 A7,7 0 0 0 13.5,16.5 A5.5,5.5 0 0 0 12.5,27.5 Z" fill="#E3EDF2" stroke="#8CA8B8" stroke-width="1.5"/>
+    </symbol>
+    <symbol id="wx-overcast" viewBox="0 0 36 36">
+      <path d="M9.5,26.5 H26.5 A5.5,5.5 0 0 0 26.8,15.6 A7.5,7.5 0 0 0 12.8,14.2 A6,6 0 0 0 9.5,26.5 Z" fill="#D5E1E8" stroke="#7E9AA9" stroke-width="1.5"/>
+    </symbol>
+    <symbol id="wx-fog" viewBox="0 0 36 36">
+      <path d="M10,20.5 H26 A4.5,4.5 0 0 0 26,11.8 A6.2,6.2 0 0 0 14,11 A4.8,4.8 0 0 0 10,20.5 Z" fill="#DCE6EC" stroke="#8DA4B2" stroke-width="1.4"/>
+      <g stroke="#8DA4B2" stroke-width="2" stroke-linecap="round">
+        <line x1="8" y1="25" x2="28" y2="25"/><line x1="11" y1="29.5" x2="25" y2="29.5"/>
+      </g>
+    </symbol>
+    <symbol id="wx-drizzle" viewBox="0 0 36 36">
+      <path d="M9.5,22 H26.5 A5,5 0 0 0 26.5,12.2 A6.8,6.8 0 0 0 13.5,11.2 A5.2,5.2 0 0 0 9.5,22 Z" fill="#DCE8EF" stroke="#7B9EB2" stroke-width="1.5"/>
+      <g stroke="#4593B8" stroke-width="2" stroke-linecap="round">
+        <line x1="13" y1="25.5" x2="11.8" y2="29.5"/><line x1="19" y1="25.5" x2="17.8" y2="29.5"/><line x1="25" y1="25.5" x2="23.8" y2="29.5"/>
+      </g>
+    </symbol>
+    <symbol id="wx-rain" viewBox="0 0 36 36">
+      <path d="M9.5,21 H26.5 A5,5 0 0 0 26.5,11.2 A6.8,6.8 0 0 0 13.5,10.2 A5.2,5.2 0 0 0 9.5,21 Z" fill="#CEDEE8" stroke="#688DA3" stroke-width="1.5"/>
+      <g stroke="#2F7EA6" stroke-width="2.2" stroke-linecap="round">
+        <line x1="12.5" y1="24.5" x2="10.5" y2="30.5"/><line x1="18.5" y1="24.5" x2="16.5" y2="30.5"/><line x1="24.5" y1="24.5" x2="22.5" y2="30.5"/>
+      </g>
+    </symbol>
+    <symbol id="wx-heavyrain" viewBox="0 0 36 36">
+      <path d="M9,20.5 H27 A5,5 0 0 0 27,10.8 A7,7 0 0 0 13.2,9.8 A5.2,5.2 0 0 0 9,20.5 Z" fill="#BCCFD9" stroke="#537589" stroke-width="1.5"/>
+      <g stroke="#1E668C" stroke-width="2.4" stroke-linecap="round">
+        <line x1="11.5" y1="24" x2="9.2" y2="31"/><line x1="16.5" y1="24" x2="14.2" y2="31"/>
+        <line x1="21.5" y1="24" x2="19.2" y2="31"/><line x1="26.5" y1="24" x2="24.2" y2="31"/>
+      </g>
+    </symbol>
+    <symbol id="wx-thunder" viewBox="0 0 36 36">
+      <path d="M9,20.5 H27 A5,5 0 0 0 27,10.8 A7,7 0 0 0 13.2,9.8 A5.2,5.2 0 0 0 9,20.5 Z" fill="#B8C8D2" stroke="#536B7A" stroke-width="1.5"/>
+      <polygon points="19,21 14,28 18,28 16.5,33.5 23,25.5 19,25.5" fill="#E69B1E"/>
+    </symbol>
+  </svg>
+
+  <!-- Hero Banner -->
+  <header class="hero">
+    <img class="hero-art" src="assets/hero-banner.jpg" alt="惠州西湖泗洲塔與廣州永慶坊月亮橋水彩全景插畫">
+    <div class="hero-overlay">
+      <div class="hero-card">
+        <span class="hero-kicker">25/12 – 29/12 · 聖誕五天四夜</span>
+        <h1>惠州・廣州五天四夜聖誕之旅</h1>
+        <p class="hero-sub">香港 ⇄ 惠州西湖・東坡古韻 ⇄ 廣州西關・白鵝潭新地標</p>
+        <nav class="hero-nav" aria-label="頁面快速導覽">
+          <a href="#weather">天氣預報</a>
+          <a href="#itinerary">每日行程</a>
+          <a href="#highlights">景點放大圖</a>
+          <a href="#route-map">行程路線圖</a>
+          <a href="#hotels">每晚住宿</a>
+          <a href="#tips">實用貼士</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <!-- 1. Weather Forecast Card -->
+    <section id="weather" class="sec" aria-labelledby="wx-heading">
+      <div class="sec-head">
+        <h2 id="wx-heading" class="sec-title">五日天氣預報</h2>
+        <span class="sec-tag">打開網頁自動更新</span>
+      </div>
+      <div class="wx-box">
+        <!-- wx:auto:start -->
+        <ul class="wx-grid">
+          <li class="wx-day" data-wx-date="2026-12-25" data-wx-loc="huizhou">
+            <div class="wx-top">
+              <span class="wx-d">25/12（五）</span>
+              <span class="wx-loc">惠州</span>
+            </div>
+            <div class="wx-mid">
+              <svg class="wx-ico" aria-hidden="true"><use href="#wx-overcast"/></svg>
+              <span class="wx-t">10–18<small>°C</small></span>
+            </div>
+            <span class="wx-c">陰</span>
+            <span class="wx-tip">早晚偏凍，記得帶保暖褸</span>
+          </li>
+          <li class="wx-day" data-wx-date="2026-12-26" data-wx-loc="huizhou">
+            <div class="wx-top">
+              <span class="wx-d">26/12（六）</span>
+              <span class="wx-loc">惠州</span>
+            </div>
+            <div class="wx-mid">
+              <svg class="wx-ico" aria-hidden="true"><use href="#wx-cloudy"/></svg>
+              <span class="wx-t">7–14<small>°C</small></span>
+            </div>
+            <span class="wx-c">多雲</span>
+            <span class="wx-tip">早晚偏凍，記得帶保暖褸</span>
+          </li>
+          <li class="wx-day" data-wx-date="2026-12-27" data-wx-loc="huizhou,guangzhou">
+            <div class="wx-top">
+              <span class="wx-d">27/12（日）</span>
+              <span class="wx-loc wx-loc--gz">惠→穗</span>
+            </div>
+            <div class="wx-mid">
+              <svg class="wx-ico" aria-hidden="true"><use href="#wx-sun"/></svg>
+              <span class="wx-t">5–16<small>°C</small></span>
+            </div>
+            <span class="wx-c">晴</span>
+            <span class="wx-tip">早晚偏凍，記得帶保暖褸</span>
+          </li>
+          <li class="wx-day" data-wx-date="2026-12-28" data-wx-loc="guangzhou">
+            <div class="wx-top">
+              <span class="wx-d">28/12（一）</span>
+              <span class="wx-loc wx-loc--gz">廣州</span>
+            </div>
+            <div class="wx-mid">
+              <svg class="wx-ico" aria-hidden="true"><use href="#wx-sun"/></svg>
+              <span class="wx-t">6–18<small>°C</small></span>
+            </div>
+            <span class="wx-c">大致天晴</span>
+            <span class="wx-tip">早晚偏凍，記得帶保暖褸</span>
+          </li>
+          <li class="wx-day wx-day--last" data-wx-date="2026-12-29" data-wx-loc="guangzhou">
+            <div class="wx-top">
+              <span class="wx-d">29/12（二）</span>
+              <span class="wx-loc wx-loc--gz">廣州</span>
+            </div>
+            <div class="wx-mid">
+              <svg class="wx-ico" aria-hidden="true"><use href="#wx-drizzle"/></svg>
+              <span class="wx-t">12–19<small>°C</small></span>
+            </div>
+            <span class="wx-c">毛毛雨<span class="wx-pp">降雨概率 25%</span></span></span>
+            <span class="wx-tip">間中有微雨，帶把縮骨遮；早晚清涼，帶件外套</span>
+          </li>
+        </ul>
+        <p class="wx-src">資料：Open-Meteo，最後更新 <span class="wx-upd">20/12 13:56</span>（香港時間）</p>
+        <!-- wx:auto:end -->
+      </div>
+    </section>
+
+    <!-- 2. Daily Itinerary -->
+    <section id="itinerary" class="sec" aria-labelledby="itin-heading">
+      <div class="sec-head">
+        <h2 id="itin-heading" class="sec-title">每日行程時間表</h2>
+        <span class="sec-tag">惠州 2 日 → 廣州 3 日</span>
+      </div>
+
+      <!-- Chapter 1: Huizhou -->
+      <div class="city-band">
+        <h3>第一站：惠州篇（25/12 – 26/12）</h3>
+        <span>東坡古韻・西湖山水・橋東夜色</span>
+      </div>
+
+      <!-- Day 1 -->
+      <article class="day-card">
+        <div class="day-head">
+          <div class="day-badge-row">
+            <span class="day-pill day-pill--xmas">Day 1｜25/12（星期五）</span>
+          </div>
+          <h3 class="day-title">初遇惠州・東坡古韻・聖誕夜遊</h3>
+          <span class="wx-note" data-wx-date="2026-12-25" data-wx-loc="huizhou" data-wx-place="惠州">天氣（惠州）：陰，10–18°C；早晚偏凍，記得帶保暖褸。</span>
+        </div>
+        <ol class="tl">
+          <li class="tl-move"><span class="tl-time">10:20</span><span class="tl-text"><strong>葵芳新都會廣場</strong>乘永東巴士出發</span></li>
+          <li class="tl-move"><span class="tl-time">約 13:30</span><span class="tl-text">惠州帝康酒店下車</span></li>
+          <li><span class="tl-time">14:00</span><span class="tl-text"><strong>惠藝酒店</strong>辦理入住</span></li>
+          <li class="tl-food"><span class="tl-time">14:30</span><span class="tl-text">午餐：<strong>回味農家菜</strong></span></li>
+          <li class="tl-move"><span class="tl-time">15:30</span><span class="tl-text">出發前往東坡祠</span></li>
+          <li><span class="tl-time">15:45–17:00</span><span class="tl-text">遊覽<strong>東坡祠</strong></span></li>
+          <li class="tl-food"><span class="tl-time">17:15–19:15</span><span class="tl-text">晚餐：<strong>潮汕鮮牛肉火鍋</strong></span></li>
+          <li><span class="tl-time">19:30–20:45</span><span class="tl-text"><strong>野島文化生活社區</strong></span></li>
+          <li><span class="tl-time">21:00–21:30</span><span class="tl-text"><strong>水東街夜景</strong></span></li>
+          <li class="tl-food"><span class="tl-time">21:30</span><span class="tl-text">宵夜糖水：<strong>娟姨燉品店</strong></span></li>
+          <li><span class="tl-time">22:00</span><span class="tl-text">返回酒店休息</span></li>
+        </ol>
+      </article>
+
+      <!-- Day 2 -->
+      <article class="day-card">
+        <div class="day-head">
+          <div class="day-badge-row">
+            <span class="day-pill">Day 2｜26/12（星期六）</span>
+          </div>
+          <h3 class="day-title">植物園・西湖塔影・橋東夜色</h3>
+          <span class="wx-note" data-wx-date="2026-12-26" data-wx-loc="huizhou" data-wx-place="惠州">天氣（惠州）：多雲，7–14°C；早晚偏凍，記得帶保暖褸。</span>
+        </div>
+        <ol class="tl">
+          <li><span class="tl-time">08:00</span><span class="tl-text">酒店出發</span></li>
+          <li class="tl-food"><span class="tl-time">08:00–09:30</span><span class="tl-text"><strong>憶花沁酒樓</strong>早茶</span></li>
+          <li><span class="tl-time">09:35–11:45</span><span class="tl-text"><strong>惠州植物園</strong></span></li>
+          <li class="tl-food"><span class="tl-time">12:10–13:45</span><span class="tl-text">午餐：<strong>竹園農家飯店</strong>（客家窯雞）</span></li>
+          <li><span class="tl-time">14:10–16:00</span><span class="tl-text"><strong>惠州西湖、泗洲塔、蘇堤、九曲橋</strong></span></li>
+          <li><span class="tl-time">16:15–17:00</span><span class="tl-text"><strong>合江樓</strong></span></li>
+          <li><span class="tl-time">17:00–17:45</span><span class="tl-text"><strong>752藝術倉</strong></span></li>
+          <li class="tl-food"><span class="tl-time">17:45–19:00</span><span class="tl-text"><strong>水東街</strong>黃昏夜景及晚餐</span></li>
+          <li><span class="tl-time">19:00–20:10</span><span class="tl-text"><strong>東江江邊</strong>散步</span></li>
+          <li class="tl-food"><span class="tl-time">20:30–21:40</span><span class="tl-text"><strong>水口人民路夜市</strong>、街頭小食</span></li>
+          <li><span class="tl-time">22:00</span><span class="tl-text">返回酒店休息</span></li>
+        </ol>
+      </article>
+
+      <!-- Chapter 2: Guangzhou -->
+      <div class="city-band city-band--gz">
+        <h3>第二站：廣州篇（27/12 – 29/12）</h3>
+        <span>西關風情・白鵝潭新地標・北京路散策</span>
+      </div>
+
+      <!-- Day 3 -->
+      <article class="day-card">
+        <div class="day-head">
+          <div class="day-badge-row">
+            <span class="day-pill day-pill--gz">Day 3｜27/12（星期日）</span>
+          </div>
+          <h3 class="day-title">從惠州到廣州・西關風情</h3>
+          <span class="wx-note" data-wx-date="2026-12-27" data-wx-loc="huizhou,guangzhou" data-wx-place="惠州→廣州">天氣（惠州→廣州）：晴，5–16°C；早晚偏凍，記得帶保暖褸。</span>
+        </div>
+        <ol class="tl">
+          <li class="tl-food"><span class="tl-time">09:00–11:00</span><span class="tl-text">早餐及購買手信</span></li>
+          <li><span class="tl-time">11:00–11:30</span><span class="tl-text">酒店退房</span></li>
+          <li class="tl-move"><span class="tl-time">11:30</span><span class="tl-text">前往<strong>西湖東城際站</strong></span></li>
+          <li class="tl-move"><span class="tl-time">約 12:42</span><span class="tl-text">乘<strong>廣惠城際快車</strong>前往廣州</span></li>
+          <li class="tl-move"><span class="tl-time">約 14:15</span><span class="tl-text">抵達<strong>番禺站</strong></span></li>
+          <li><span class="tl-time">15:00</span><span class="tl-text"><strong>逸里優居酒店</strong>辦理入住</span></li>
+          <li class="tl-food"><span class="tl-time">15:15–16:30</span><span class="tl-text">酒店下午茶及休息</span></li>
+          <li class="tl-move"><span class="tl-time">16:30</span><span class="tl-text">出發前往粵陳記</span></li>
+          <li class="tl-food"><span class="tl-time">17:00–19:30</span><span class="tl-text">晚餐：<strong>粵陳記粥底火鍋</strong></span></li>
+          <li><span class="tl-time">20:00–21:00</span><span class="tl-text"><strong>永慶坊、月亮橋</strong></span></li>
+          <li><span class="tl-time">21:25–22:15</span><span class="tl-text"><strong>聚龍灣太古里</strong></span></li>
+          <li><span class="tl-time">22:30</span><span class="tl-text">返回酒店休息</span></li>
+        </ol>
+      </article>
+
+      <!-- Day 4 -->
+      <article class="day-card">
+        <div class="day-head">
+          <div class="day-badge-row">
+            <span class="day-pill day-pill--gz">Day 4｜28/12（星期一）</span>
+          </div>
+          <h3 class="day-title">園林茶香・西關老街・白鵝潭夜色</h3>
+          <span class="wx-note" data-wx-date="2026-12-28" data-wx-loc="guangzhou" data-wx-place="廣州">天氣（廣州）：大致天晴，6–18°C；早晚偏凍，記得帶保暖褸。</span>
+        </div>
+        <ol class="tl">
+          <li><span class="tl-time">10:00</span><span class="tl-text">酒店出發</span></li>
+          <li class="tl-food"><span class="tl-time">10:25–12:00</span><span class="tl-text"><strong>泮溪酒家</strong>飲茶</span></li>
+          <li><span class="tl-time">12:00–13:00</span><span class="tl-text"><strong>荔灣湖公園</strong></span></li>
+          <li><span class="tl-time">13:00–13:45</span><span class="tl-text"><strong>泮塘五約老街</strong></span></li>
+          <li><span class="tl-time">13:45–14:45</span><span class="tl-text"><strong>上下九步行街</strong></span></li>
+          <li><span class="tl-time">15:00–16:30</span><span class="tl-text"><strong>荔灣領展廣場</strong></span></li>
+          <li class="tl-move"><span class="tl-time">16:30</span><span class="tl-text">出發前往船台1914</span></li>
+          <li><span class="tl-time">17:00–18:30</span><span class="tl-text"><strong>船台1914、廣船工業遺址</strong></span></li>
+          <li class="tl-move"><span class="tl-time">18:30–19:00</span><span class="tl-text">前往白鵝潭萬象城</span></li>
+          <li class="tl-food"><span class="tl-time">19:00–20:15</span><span class="tl-text">晚餐：<strong>清平飯店</strong>（暫定）</span></li>
+          <li><span class="tl-time">20:15–21:30</span><span class="tl-text"><strong>萬象城、Olé超市</strong>購物</span></li>
+          <li><span class="tl-time">21:30–22:00</span><span class="tl-text"><strong>白鵝潭江邊夜景</strong></span></li>
+          <li><span class="tl-time">22:00</span><span class="tl-text">返回酒店休息</span></li>
+        </ol>
+      </article>
+
+      <!-- Day 5 -->
+      <article class="day-card">
+        <div class="day-head">
+          <div class="day-badge-row">
+            <span class="day-pill day-pill--xmas">Day 5｜29/12（星期二）</span>
+          </div>
+          <h3 class="day-title">千年文物・北京路散策・滿載而歸</h3>
+          <span class="wx-note" data-wx-date="2026-12-29" data-wx-loc="guangzhou" data-wx-place="廣州">天氣（廣州）：毛毛雨，12–19°C；間中有微雨，帶把縮骨遮；早晚清涼，帶件外套。</span>
+        </div>
+        <ol class="tl">
+          <li><span class="tl-time">10:00</span><span class="tl-text">酒店退房</span></li>
+          <li class="tl-move"><span class="tl-time">10:30–10:45</span><span class="tl-text"><strong>海珠廣場豐巢</strong>寄存行李</span></li>
+          <li class="tl-move"><span class="tl-time">10:45–11:15</span><span class="tl-text">步行前往幸運樓</span></li>
+          <li class="tl-food"><span class="tl-time">11:15–12:45</span><span class="tl-text"><strong>幸運樓</strong>飲茶及午餐</span></li>
+          <li><span class="tl-time">13:00–14:15</span><span class="tl-text"><strong>南越王博物院（王宮展區）</strong></span></li>
+          <li><span class="tl-time">14:15–14:45</span><span class="tl-text"><strong>北京路步行街</strong></span></li>
+          <li><span class="tl-time">14:45–15:15</span><span class="tl-text"><strong>大佛古寺</strong></span></li>
+          <li><span class="tl-time">15:15–16:00</span><span class="tl-text"><strong>北京路天河城</strong>購物</span></li>
+          <li class="tl-move"><span class="tl-time">16:00–16:30</span><span class="tl-text">返回海珠廣場取行李</span></li>
+          <li class="tl-move"><span class="tl-time">16:30</span><span class="tl-text"><strong>永東巴士</strong>報到</span></li>
+          <li class="tl-move"><span class="tl-time">17:00</span><span class="tl-text">乘<strong>永東巴士</strong>返回葵芳新都會廣場</span></li>
+        </ol>
+        <div class="day-foot">
+          <div><strong>行李寄存地點：</strong>海珠廣場地鐵站外 F 出口豐巢寄存櫃</div>
+          <div><strong>回程巴士上車地址：</strong>廣州市越秀區海珠廣場僑光路 12 號（回港車票已確認）</div>
+        </div>
+      </article>
+    </section>
+
+    <!-- 3. Highlight Illustrations -->
+    <section id="highlights" class="sec" aria-labelledby="hl-heading">
+      <div class="sec-head">
+        <h2 id="hl-heading" class="sec-title">景點放大圖</h2>
+        <span class="sec-tag">五大必睇風光</span>
+      </div>
+      <div class="spot-grid">
+        <article class="spot-card spot-card--wide">
+          <img class="spot-img" src="assets/spot-xihu.jpg" alt="惠州西湖泗洲塔、蘇堤與九曲橋水彩風景圖">
+          <div class="spot-body">
+            <span class="spot-day">Day 2 · 26/12</span>
+            <h3>惠州西湖・泗洲塔與九曲橋</h3>
+            <p>素有「五湖六橋十八景」美譽，登上孤山望向古雅嘅泗洲塔，沿蘇堤同九曲橋漫步，垂柳倒映喺碧綠湖面，係惠州最經典嘅山水畫卷。</p>
+          </div>
+        </article>
+
+        <article class="spot-card">
+          <img class="spot-img" src="assets/spot-dongpo.jpg" alt="惠州東坡祠庭園與合江樓兩江交匯水彩風景圖">
+          <div class="spot-body">
+            <span class="spot-day">Day 1–2 · 25/12–26/12</span>
+            <h3>東坡祠與合江樓</h3>
+            <p>蘇東坡寓居惠州時嘅故居遺址，青磚灰瓦配翠竹庭園；不遠處嘅合江樓矗立喺東江同西枝江交匯處，可乘電梯登樓俯瞰兩江匯流。</p>
+          </div>
+        </article>
+
+        <article class="spot-card">
+          <img class="spot-img" src="assets/spot-yongqing.jpg" alt="廣州永慶坊月亮橋倒影與西關滿洲窗水彩風景圖">
+          <div class="spot-body">
+            <span class="spot-day">Day 3–4 · 27/12–28/12</span>
+            <h3>永慶坊月亮橋與荔灣西關</h3>
+            <p>西關老城最具韻味嘅嶺南騎樓同七彩滿洲窗，入夜後月亮橋拱洞喺荔枝灣涌倒映成一輪金色滿月，配埋隔鄰荔灣湖同泮塘五約老街，格外有氣氛。</p>
+          </div>
+        </article>
+
+        <article class="spot-card">
+          <img class="spot-img" src="assets/spot-chuantai.jpg" alt="廣州船台1914紅白塔吊與白鵝潭珠江日落水彩風景圖">
+          <div class="spot-body">
+            <span class="spot-day">Day 4 · 28/12</span>
+            <h3>船台1914與白鵝潭濱江</h3>
+            <p>由百年廣船船塢活化而成嘅全新藝文地標，保留巨型工業塔吊同船台遺址，連接聚龍灣太古里同白鵝潭萬象城，黃昏沿珠江岸線散步視野開闊。</p>
+          </div>
+        </article>
+
+        <article class="spot-card">
+          <img class="spot-img" src="assets/spot-nanyue.jpg" alt="南越王博物院王宮遺跡與北京路大佛古寺水彩風景圖">
+          <div class="spot-body">
+            <span class="spot-day">Day 5 · 29/12</span>
+            <h3>南越王博物院與大佛古寺</h3>
+            <p>喺繁華嘅北京路核心地段，一轉彎就係二千年前嘅南越國王宮御苑遺跡，再步行幾分鐘就到大佛古寺金頂殿宇，古今交錯一眼睇晒。</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 4. Illustrated Route Map -->
+    <section id="route-map" class="sec" aria-labelledby="map-heading">
+      <div class="sec-head">
+        <h2 id="map-heading" class="sec-title">行程路線圖</h2>
+        <span class="sec-tag">全線景點 A – M 順序標記</span>
+      </div>
+      <div class="map-card">
+        <img src="assets/route-map.svg" alt="香港葵芳、惠州、廣州五天四夜總路線圖">
+      </div>
+      <div class="map-subgrid">
+        <div class="map-inset">
+          <img src="assets/map-huizhou.svg" alt="惠州西湖、東坡祠、植物園、合江樓與水東街景點分佈圖 A 至 F">
+        </div>
+        <div class="map-inset">
+          <img src="assets/map-guangzhou.svg" alt="廣州番禺站、白鵝潭、永慶坊、荔灣湖、船台1914、南越王博物院與海珠廣場景點分佈圖 G 至 M">
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Accommodation -->
+    <section id="hotels" class="sec" aria-labelledby="hotel-heading">
+      <div class="sec-head">
+        <h2 id="hotel-heading" class="sec-title">每晚住宿</h2>
+        <span class="sec-tag">惠州 2 晚 · 廣州 2 晚</span>
+      </div>
+      <div class="hotel-grid">
+        <article class="hotel-card">
+          <span class="hotel-nights">25/12 – 26/12｜惠州（2 晚）</span>
+          <h3>惠藝酒店（惠州西湖水東街店）</h3>
+          <p class="hotel-meta"><strong>地址：</strong>惠州市惠城區環城西二路 3 號惠藝珠寶大廈（西湖平湖門對面）</p>
+        </article>
+
+        <article class="hotel-card hotel-card--gz">
+          <span class="hotel-nights">27/12 – 28/12｜廣州（2 晚）</span>
+          <h3>廣州沙面島逸里優居（白鵝潭萬象城店）</h3>
+          <p class="hotel-meta"><strong>地址：</strong>廣州市荔灣區芳村大道東 200 號 1850 創意園 53 棟</p>
+          <p class="hotel-meta"><strong>電話：</strong><a href="tel:+862080501588">+86 20 8050 1588</a></p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 6. Practical Tips -->
+    <section id="tips" class="sec" aria-labelledby="tips-heading">
+      <div class="sec-head">
+        <h2 id="tips-heading" class="sec-title">實用貼士</h2>
+        <span class="sec-tag">出發前必備清單</span>
+      </div>
+      <div class="tips-grid">
+        <article class="tip-card">
+          <h3>證件及隨身物品</h3>
+          <ul>
+            <li>帶備香港身份證及有效回鄉證。</li>
+            <li>記住帶個人常備藥物。</li>
+            <li>帶備充電器及流動電源（尿袋）。</li>
+          </ul>
+        </article>
+
+        <article class="tip-card">
+          <h3>聖誕冬日穿搭</h3>
+          <ul>
+            <li>惠州及廣州 12 月底早晚清涼偏凍，清晨氣溫可低至 5–10°C。</li>
+            <li>建議帶備保暖外套或羽絨，並用洋蔥式穿法方便室內外除著。</li>
+          </ul>
+        </article>
+
+        <article class="tip-card">
+          <h3>景點入場及預約</h3>
+          <ul>
+            <li><strong>南越王博物院（王宮展區）：</strong>免費參觀，須提前喺微信公眾號「南越王博物院」預約「王宮預約」，由西門（北京路 374 號）憑二維碼入場。</li>
+            <li><strong>東坡祠、惠州植物園、合江樓：</strong>均免費免預約（東坡祠建議 16:15 前入館）。</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <footer class="site-foot">
+      <p class="wish">聖誕快樂！</p>
+      <p class="wish-sub">祝大家旅途愉快、食得開心、玩得盡興！</p>
+    </footer>
+  </main>
+
+  <script type="application/json" id="wx-cfg">
+  {
+    "locs": {
+      "huizhou": [23.1115, 114.4158],
+      "guangzhou": [23.1291, 113.2644]
+    }
+  }
+  </script>
+
+  <script>
+  (function () {
+    var cfgEl = document.getElementById("wx-cfg");
+    if (!cfgEl) return;
+    var cfg = JSON.parse(cfgEl.textContent).locs;
+    var names = Object.keys(cfg);
+    var lats = names.map(function (n) { return cfg[n][0]; }).join(",");
+    var lons = names.map(function (n) { return cfg[n][1]; }).join(",");
+    var url = "https://api.open-meteo.com/v1/forecast?latitude=" + lats +
+      "&longitude=" + lons +
+      "&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max" +
+      "&timezone=Asia%2FHong_Kong&forecast_days=16";
+
+    var WMO = {
+      0: ["晴", "sun"], 1: ["大致天晴", "sun"], 2: ["多雲", "cloudy"], 3: ["陰", "overcast"],
+      45: ["有霧", "fog"], 48: ["有霧", "fog"],
+      51: ["毛毛雨", "drizzle"], 53: ["毛毛雨", "drizzle"], 55: ["毛毛雨", "drizzle"],
+      56: ["毛毛雨", "drizzle"], 57: ["毛毛雨", "drizzle"],
+      61: ["小雨", "rain"], 63: ["中雨", "rain"], 65: ["大雨", "heavyrain"],
+      66: ["小雨", "rain"], 67: ["大雨", "heavyrain"],
+      80: ["陣雨", "rain"], 81: ["陣雨", "rain"], 82: ["大陣雨", "heavyrain"],
+      95: ["雷暴", "thunder"], 96: ["雷暴", "thunder"], 99: ["雷暴", "thunder"]
+    };
+
+    function rainTip(code, prob) {
+      if (code >= 95) return "可能有雷暴，帶遮，避開空曠位";
+      if (prob >= 70 || code === 65 || code === 67 || code === 82) return "好大機會落雨，記得帶遮";
+      if (prob >= 50) return "可能落雨，帶遮";
+      if (code >= 51 && prob >= 20) return "間中有微雨，帶把縮骨遮";
+      if (code === 45 || code === 48) return "有霧，睇景未必清";
+      return "";
+    }
+
+    function tempTip(lo, hi, code) {
+      if (hi >= 30) return "下晝熱，多飲水、做足防曬";
+      if (lo <= 10) return "早晚偏凍，記得帶保暖褸";
+      if (lo <= 16) return "早晚清涼，帶件外套";
+      if (code <= 2) return "日頭舒服，適合戶外散步";
+      return "天氣舒適，輕鬆出行";
+    }
+
+    function makeTip(lo, hi, code, prob) {
+      var parts = [rainTip(code, prob), tempTip(lo, hi, code)].filter(Boolean);
+      return parts.join("；");
+    }
+
+    function summarise(list, date) {
+      var los = [], his = [], codes = [], probs = [];
+      for (var k = 0; k < list.length; k++) {
+        var d = list[k];
+        var idx = d.time.indexOf(date);
+        if (idx === -1) return null;
+        var mn = d.temperature_2m_min[idx], mx = d.temperature_2m_max[idx], cd = d.weather_code[idx];
+        if (mn == null || mx == null || cd == null) return null;
+        los.push(mn); his.push(mx); codes.push(cd);
+        probs.push(d.precipitation_probability_max[idx] || 0);
+      }
+      return {
+        lo: Math.round(Math.min.apply(null, los)),
+        hi: Math.round(Math.max.apply(null, his)),
+        code: Math.max.apply(null, codes),
+        prob: Math.round(Math.max.apply(null, probs))
+      };
+    }
+
+    var ctrl = typeof AbortController !== "undefined" ? new AbortController() : null;
+    var timer = ctrl ? setTimeout(function () { ctrl.abort(); }, 5000) : null;
+
+    fetch(url, ctrl ? { signal: ctrl.signal } : {})
+      .then(function (r) { if (!r.ok) throw new Error("http"); return r.json(); })
+      .then(function (raw) {
+        if (timer) clearTimeout(timer);
+        var arr = Array.isArray(raw) ? raw : [raw];
+        var daily = {};
+        for (var i = 0; i < names.length; i++) daily[names[i]] = arr[i].daily;
+
+        var now = new Date();
+        var hk = new Date(now.getTime() + (now.getTimezoneOffset() + 480) * 60000);
+        var pad = function (n) { return (n < 10 ? "0" : "") + n; };
+        var today = hk.getFullYear() + "-" + pad(hk.getMonth() + 1) + "-" + pad(hk.getDate());
+        var changed = false;
+
+        document.querySelectorAll(".wx-day[data-wx-date]").forEach(function (li) {
+          var date = li.getAttribute("data-wx-date");
+          if (date < today) return;
+          var locs = li.getAttribute("data-wx-loc").split(",").map(function (n) { return daily[n]; }).filter(Boolean);
+          var s = summarise(locs, date);
+          if (!s) return;
+          var w = WMO[s.code] || ["多雲", "cloudy"];
+          var tip = makeTip(s.lo, s.hi, s.code, s.prob);
+          var u = li.querySelector("use");
+          if (u) u.setAttribute("href", "#wx-" + w[1]);
+          var t = li.querySelector(".wx-t");
+          if (t) t.innerHTML = s.lo + "–" + s.hi + "<small>°C</small>";
+          var c = li.querySelector(".wx-c");
+          if (c) c.innerHTML = w[0] + (s.prob >= 20 ? '<span class="wx-pp">降雨概率 ' + s.prob + '%</span>' : "");
+          var tp = li.querySelector(".wx-tip");
+          if (tp) tp.textContent = tip;
+          changed = true;
+        });
+
+        document.querySelectorAll(".wx-note[data-wx-date]").forEach(function (el) {
+          var date = el.getAttribute("data-wx-date");
+          if (date < today) return;
+          var locs = el.getAttribute("data-wx-loc").split(",").map(function (n) { return daily[n]; }).filter(Boolean);
+          var s = summarise(locs, date);
+          if (!s) return;
+          var w = WMO[s.code] || ["多雲", "cloudy"];
+          var tip = makeTip(s.lo, s.hi, s.code, s.prob);
+          var place = el.getAttribute("data-wx-place") || "";
+          el.textContent = "天氣（" + place + "）：" + w[0] + "，" + s.lo + "–" + s.hi + "°C；" + tip + "。";
+        });
+
+        if (changed) {
+          var upd = document.querySelector(".wx-upd");
+          if (upd) upd.textContent = pad(hk.getDate()) + "/" + pad(hk.getMonth() + 1) + " " + pad(hk.getHours()) + ":" + pad(hk.getMinutes());
+        }
+      })
+      .catch(function () {
+        if (timer) clearTimeout(timer);
+      });
+  })();
+  </script>
+</body>
+</html>

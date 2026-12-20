@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 430" width="600" height="430" role="img" aria-label="惠州精華景點分佈圖 A 至 F">
+  <defs>
+    <linearGradient id="hzBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FBF8F0"/>
+      <stop offset="100%" stop-color="#F1EBE0"/>
+    </linearGradient>
+    <filter id="pinSh" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#1E302C" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+
+  <rect width="600" height="430" rx="16" fill="url(#hzBg)"/>
+
+  <!-- Background greenery / hills -->
+  <ellipse cx="105" cy="108" rx="85" ry="52" fill="#DCE9D4" opacity="0.8"/>
+  <ellipse cx="210" cy="245" rx="95" ry="70" fill="#E3EEDB" opacity="0.65"/>
+
+  <!-- East River (東江) flowing north-east to west -->
+  <path d="M585,82 Q480,105 405,125 Q335,142 260,120 Q165,92 20,105" fill="none" stroke="#9DD0DF" stroke-width="26" stroke-linecap="round" opacity="0.85"/>
+  <!-- Xizhi River (西枝江) joining East River at Hejiang Tower -->
+  <path d="M405,125 Q420,210 462,285 Q495,345 535,415" fill="none" stroke="#A9D6E3" stroke-width="18" stroke-linecap="round" opacity="0.82"/>
+
+  <!-- Huizhou West Lake (惠州西湖) -->
+  <path d="M160,185 C195,155 268,162 286,202 C302,238 272,286 226,294 C180,302 135,274 134,232 C133,205 144,195 160,185 Z" fill="#8CC6D8" stroke="#FFFFFF" stroke-width="2"/>
+  <!-- Su Causeway & island inside West Lake -->
+  <path d="M162,236 Q210,224 268,236" fill="none" stroke="#E8DFCE" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="204" cy="214" r="14" fill="#B7D3AE"/>
+
+  <!-- Water Labels -->
+  <text x="275" y="128" font-family="'Noto Sans TC','PingFang HK',sans-serif" font-size="11.5" font-weight="600" fill="#3B6E7D">東 江</text>
+  <text x="454" y="250" font-family="'Noto Sans TC','PingFang HK',sans-serif" font-size="11" font-weight="600" fill="#3B6E7D">西枝江</text>
+  <text x="186" y="264" font-family="'Noto Sans TC','PingFang HK',sans-serif" font-size="11.5" font-weight="700" fill="#2A5B6B">惠州西湖</text>
+
+  <!-- Sightseeing path lines -->
+  <path d="M294,230 L392,165 L446,196 L385,134" fill="none" stroke="#C44536" stroke-width="2.5" stroke-dasharray="5 4" opacity="0.85"/>
+  <path d="M294,230 L118,125 L208,214 L385,134 L506,158" fill="none" stroke="#1F7A6E" stroke-width="2.5" stroke-dasharray="5 4" opacity="0.85"/>
+
+  <!-- Pin A: 惠藝酒店 -->
+  <g transform="translate(294, 230)" filter="url(#pinSh)">
+    <circle r="13" fill="#C44536" stroke="#FFFFFF" stroke-width="2.5"/>
+    <text y="4.5" text-anchor="middle" font-family="'Noto Sans TC',sans-serif" font-size="12" font-weight="800" fill="#FFFFFF">A</text>
+    <rect x="-12" y="18" width="136" height="36" rx="8" fill="#FFFFFF" stroke="#E4D7C5" stroke-width="1"/>
+    <text x="-4" y="33" font-family="'Noto Sans TC','PingFang HK',sans-serif" font-size="11" font-weight="700" fill="#2A2420">惠藝酒店（住宿）</text>
+    <text x="-4" y="47" font-family="'Noto Sans TC','PingFang HK',sans-serif" font-size="9.5" fill="#6E655B">西湖平湖門對面</text>
+  </g>
+
+  <!-- Pin B: 東坡祠 & 野島 -->
+  <g transform="translate(446, 198)" filter="url(#pinSh)">
+    <circle r="13" fill="#C44536" stroke="#FFFFFF" stroke-width="2.5"/>
+    <text y="4.5" text-anchor="middle" font-family="'Noto Sans TC',sans-serif" font-size="12" font-weight="800" fill="#FFFFFF">B</text>
+    <rect x="17" y="-16" width="124" height="36" rx="8" fill="#FFFFFF" stroke="#E4D7C5" stroke-width="1"/>
+    <text x="25" y="-1" font-family="'Noto Sans TC','PingFang HK',sans-serif" font-size="11" font-weight="700" fill="#2A2420">東坡祠・野島社區</text>
+    <text x="25" y="13" font-family="'Noto Sans TC','PingFang HK',sans-serif" font-size="9.5" fill="#6E655B">25/12 下午至晚上</text>
+  </g>
+
+  <!-- Pin C: 惠州植物園 -->
+  <g transform="translate(116, 126)" filter="url(#pinSh)">
+    <circle r="13" fill="#1F7A6E" stroke="#FFFFFF" stroke-width="2.5"/>
+    <text y="4.5" text-anchor="middle" font-family="'Noto Sans TC',sans-serif" font-size="12" font-weight="800" fill="#FFFFFF">C</text>
+    <rect x="-92" y="-44" width="126" height="34" rx="8" fill="#FFFFFF" stroke="#C9DCD6" stroke-width="1"/>
+    <text x="-84" y="-29" font-family="'Noto Sans TC','PingFang HK',sans-serif" font-size="11" font-weight="700" fill="#17524A">惠州植物園</text>
+    <text x="-84" y="-16" font-family="'Noto Sans TC','PingFang HK',sans-serif" font-size="9.5" fill="#5A6C67">26/12 上午・豐山</text>
+  </g>
+
+  <!-- Pin D: 西湖・泗洲塔・蘇堤・九曲橋 -->
+  <g transform="translate(204, 214)" filter="url(#pinSh)">
+    <circle r="13" fill="#1F7A6E" stroke="#FFFFFF" stroke-width="2.5"/>
+    <text y="4.5" text-anchor="middle" font-family="'Noto Sans TC',sans-serif" font-size="12" font-weight="800" fill="#FFFFFF">D</text>
+    <rect x="-182" y="18" width="166" height="36" rx="8" fill="#FFFFFF" stroke="#C9DCD6" stroke-width="1"/>
+    <text x="-174" y="33" font-family="'Noto Sans TC','PingFang HK',sans-serif" font-size="11" font-weight="700" fill="#17524A">西湖・泗洲塔・九曲橋</text>
+    <text x="-174" y="47" font-family="'Noto Sans TC','PingFang HK',sans-serif" font-size="9.5" fill="#5A6C67">26/12 下午・蘇堤漫步</text>
+  </g>
+
+  <!-- Pin E: 合江樓・752藝術倉・水東街 -->
+  <g transform="translate(384, 134)" filter="url(#pinSh)">
+    <circle r="13" fill="#1F7A6E" stroke="#FFFFFF" stroke-width="2.5"/>
+    <text y="4.5" text-anchor="middle" font-family="'Noto Sans TC',sans-serif" font-size="12" font-weight="800" fill="#FFFFFF">E</text>
+    <rect x="-78" y="-54" width="174" height="36" rx="8" fill="#FFFFFF" stroke="#C9DCD6" stroke-width="1"/>
+    <text x="-70" y="-39" font-family="'Noto Sans TC','PingFang HK',sans-serif" font-size="11" font-weight="700" fill="#17524A">合江樓・752藝術倉・水東街</text>
+    <text x="-70" y="-25" font-family="'Noto Sans TC','PingFang HK',sans-serif" font-size="9.5" fill="#5A6C67">25–26/12 夜景及東江散步</text>
+  </g>
+
+  <!-- Pin F: 水口夜市 / 西湖東城際站 -->
+  <g transform="translate(508, 152)" filter="url(#pinSh)">
+    <circle r="13" fill="#B67624" stroke="#FFFFFF" stroke-width="2.5"/>
+    <text y="4.5" text-anchor="middle" font-family="'Noto Sans TC',sans-serif" font-size="12" font-weight="800" fill="#FFFFFF">F</text>
+    <rect x="-152" y="138" width="222" height="38" rx="8" fill="#FFFFFF" stroke="#E5D4B7" stroke-width="1"/>
+    <line x1="0" y1="13" x2="-38" y2="138" stroke="#B67624" stroke-width="1.4" stroke-dasharray="3 3"/>
+    <text x="-144" y="154" font-family="'Noto Sans TC','PingFang HK',sans-serif" font-size="11" font-weight="700" fill="#7D4F13">水口夜市（東面）／西湖東站（北面）</text>
+    <text x="-144" y="168" font-family="'Noto Sans TC','PingFang HK',sans-serif" font-size="9.5" fill="#6E6254">26/12 夜市小食 · 27/12 乘城際往廣州</text>
+  </g>
+
+  <!-- Header badge -->
+  <g transform="translate(18, 16)">
+    <rect width="236" height="38" rx="10" fill="#FFFFFF" fill-opacity="0.94" stroke="#D5E3DC" stroke-width="1.2"/>
+    <text x="14" y="24" font-family="'Noto Sans TC','PingFang HK',sans-serif" font-size="13.5" font-weight="800" fill="#17524A">惠州精華區（25/12 – 27/12）</text>
+  </g>
+
+  <!-- Bottom mini legend -->
+  <g transform="translate(18, 376)">
+    <rect width="564" height="36" rx="10" fill="#FFFFFF" fill-opacity="0.92" stroke="#E4DAC9" stroke-width="1"/>
+    <circle cx="24" cy="18" r="6" fill="#C44536"/>
+    <text x="36" y="22" font-family="'Noto Sans TC',sans-serif" font-size="10.5" fill="#3B342E">Day 1（25/12）景點</text>
+    <circle cx="176" cy="18" r="6" fill="#1F7A6E"/>
+    <text x="188" y="22" font-family="'Noto Sans TC',sans-serif" font-size="10.5" fill="#3B342E">Day 2（26/12）景點</text>
+    <circle cx="328" cy="18" r="6" fill="#B67624"/>
+    <text x="340" y="22" font-family="'Noto Sans TC',sans-serif" font-size="10.5" fill="#3B342E">夜市及 Day 3 城際出發點</text>
+  </g>
+</svg>

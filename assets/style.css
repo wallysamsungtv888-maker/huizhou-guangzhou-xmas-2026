@@ -1,0 +1,758 @@
+:root {
+  color-scheme: light only;
+  --bg: #FAF7F0;
+  --surface: #FFFFFF;
+  --surface-warm: #F5EFE3;
+  --ink: #24211E;
+  --ink-soft: #59524A;
+  --ink-muted: #7C7368;
+  --jade: #1F7A6E;
+  --jade-soft: #E9F4F1;
+  --crimson: #C44536;
+  --crimson-soft: #FBECE9;
+  --gold: #B67624;
+  --gold-soft: #FBF3E4;
+  --border: #E7DFD1;
+  --radius: 16px;
+  --shadow: 0 6px 22px rgba(40, 34, 28, 0.07);
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  background-color: var(--bg);
+  color: var(--ink);
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg);
+  color: var(--ink);
+  font-family: "PingFang HK", "Noto Sans TC", "Microsoft JhengHei", -apple-system, BlinkMacSystemFont, sans-serif;
+  line-height: 1.65;
+  font-size: 15.5px;
+  overflow-x: hidden;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+a {
+  color: var(--jade);
+  text-decoration: none;
+}
+
+/* Hero Banner */
+.hero {
+  position: relative;
+  width: 100%;
+  background-color: #EFE9DC;
+  overflow: hidden;
+  border-bottom: 1px solid var(--border);
+}
+
+.hero-art {
+  width: 100%;
+  height: 290px;
+  object-fit: cover;
+  object-position: center 42%;
+}
+
+.hero-overlay {
+  position: relative;
+  margin: -56px auto 0;
+  max-width: 960px;
+  padding: 0 16px 22px;
+}
+
+.hero-card {
+  background: rgba(255, 255, 255, 0.96);
+  border: 1px solid #E5DAC7;
+  border-radius: 20px;
+  padding: 20px 20px 18px;
+  box-shadow: 0 10px 30px rgba(35, 30, 24, 0.1);
+  text-align: center;
+}
+
+.hero-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: var(--crimson-soft);
+  color: #9E2E22;
+  font-size: 12.5px;
+  font-weight: 700;
+  padding: 4px 12px;
+  border-radius: 999px;
+  letter-spacing: 0.04em;
+}
+
+.hero h1 {
+  margin: 10px 0 6px;
+  font-size: clamp(23px, 5.5vw, 34px);
+  line-height: 1.25;
+  font-weight: 800;
+  color: #1F1C19;
+  letter-spacing: 0.02em;
+}
+
+.hero-sub {
+  margin: 0;
+  color: var(--ink-soft);
+  font-size: 14.5px;
+  font-weight: 500;
+}
+
+.hero-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.hero-nav a {
+  display: inline-block;
+  padding: 6px 13px;
+  border-radius: 999px;
+  background: var(--surface-warm);
+  border: 1px solid var(--border);
+  color: #2E2924;
+  font-size: 13px;
+  font-weight: 600;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.hero-nav a:hover {
+  background: var(--jade);
+  color: #FFFFFF;
+  border-color: var(--jade);
+}
+
+/* Main Container */
+.wrap {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 18px 16px 54px;
+}
+
+.sec {
+  margin-top: 32px;
+  scroll-margin-top: 18px;
+}
+
+.sec-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 14px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid var(--border);
+}
+
+.sec-title {
+  margin: 0;
+  font-size: 21px;
+  font-weight: 800;
+  color: #1E2B28;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.sec-tag {
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--ink-muted);
+}
+
+/* Weather Forecast Card */
+.wx-box {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 16px;
+  box-shadow: var(--shadow);
+}
+
+.wx-grid {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.wx-day {
+  background: #FCFBF7;
+  border: 1px solid #EAE2D4;
+  border-radius: 13px;
+  padding: 12px 11px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.wx-day--last {
+  grid-column: 1 / -1;
+}
+
+.wx-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+}
+
+.wx-d {
+  font-size: 12.5px;
+  white-space: nowrap;
+  font-weight: 800;
+  color: #1E2B28;
+}
+
+.wx-loc {
+  font-size: 11px;
+  white-space: nowrap;
+  font-weight: 700;
+  padding: 2px 7px;
+  border-radius: 999px;
+  background: var(--jade-soft);
+  color: #155950;
+}
+
+.wx-loc--gz {
+  background: var(--gold-soft);
+  color: #875514;
+}
+
+.wx-mid {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin: 4px 0 2px;
+}
+
+.wx-ico {
+  width: 34px;
+  height: 34px;
+  flex-shrink: 0;
+}
+
+.wx-t {
+  font-size: 20px;
+  font-weight: 800;
+  color: #1E1A17;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+}
+
+.wx-t small {
+  font-size: 13px;
+  font-weight: 700;
+  margin-left: 1px;
+  color: var(--ink-soft);
+}
+
+.wx-c {
+  font-size: 12.5px;
+  font-weight: 600;
+  color: #3D3731;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 5px;
+}
+
+.wx-pp {
+  font-size: 11px;
+  font-weight: 700;
+  color: #1C6487;
+  background: #E8F4FA;
+  padding: 1px 6px;
+  border-radius: 999px;
+}
+
+.wx-tip {
+  font-size: 12px;
+  color: var(--ink-soft);
+  line-height: 1.45;
+  margin-top: 2px;
+}
+
+.wx-src {
+  margin: 12px 0 0;
+  font-size: 12px;
+  color: var(--ink-muted);
+  text-align: right;
+}
+
+/* City Chapter Divider */
+.city-band {
+  margin: 22px 0 14px;
+  padding: 10px 14px;
+  border-radius: 12px;
+  background: var(--jade-soft);
+  border-left: 4px solid var(--jade);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.city-band--gz {
+  background: var(--gold-soft);
+  border-left-color: var(--gold);
+}
+
+.city-band h3 {
+  margin: 0;
+  font-size: 16.5px;
+  font-weight: 800;
+  color: #154D45;
+}
+
+.city-band--gz h3 {
+  color: #7A4B10;
+}
+
+.city-band span {
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--ink-soft);
+}
+
+/* Day Timeline Cards */
+.day-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 18px 16px;
+  margin-bottom: 16px;
+  box-shadow: var(--shadow);
+}
+
+.day-head {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding-bottom: 12px;
+  margin-bottom: 14px;
+  border-bottom: 1px dashed #E2D9C9;
+}
+
+.day-badge-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.day-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 800;
+  color: #FFFFFF;
+  background: var(--jade);
+  padding: 4px 11px;
+  border-radius: 999px;
+}
+
+.day-pill--gz {
+  background: var(--gold);
+}
+
+.day-pill--xmas {
+  background: var(--crimson);
+}
+
+.day-title {
+  margin: 4px 0 2px;
+  font-size: 18px;
+  font-weight: 800;
+  color: #1E1B18;
+}
+
+.wx-note {
+  display: inline-block;
+  font-size: 12.5px;
+  color: var(--ink-soft);
+  background: #F7F3EA;
+  padding: 4px 10px;
+  border-radius: 8px;
+  margin-top: 2px;
+}
+
+.tl {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  position: relative;
+}
+
+.tl::before {
+  content: "";
+  position: absolute;
+  left: 6px;
+  top: 8px;
+  bottom: 8px;
+  width: 2px;
+  background: #E8DFCE;
+}
+
+.tl li {
+  position: relative;
+  padding-left: 22px;
+  padding-bottom: 11px;
+  display: grid;
+  grid-template-columns: 92px 1fr;
+  gap: 8px;
+  align-items: baseline;
+}
+
+.tl li:last-child {
+  padding-bottom: 0;
+}
+
+.tl li::before {
+  content: "";
+  position: absolute;
+  left: 2px;
+  top: 7px;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--surface);
+  border: 2.5px solid var(--jade);
+}
+
+.tl li.tl-move::before {
+  border-color: var(--crimson);
+  background: var(--crimson-soft);
+}
+
+.tl li.tl-food::before {
+  border-color: var(--gold);
+  background: var(--gold-soft);
+}
+
+.tl-time {
+  font-size: 13px;
+  font-weight: 700;
+  color: #463F38;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.tl-text {
+  font-size: 14.5px;
+  color: var(--ink);
+  font-weight: 500;
+}
+
+.tl-text strong {
+  color: #1A1715;
+  font-weight: 700;
+}
+
+.day-foot {
+  margin-top: 14px;
+  padding: 11px 13px;
+  background: #FBF7EE;
+  border: 1px solid #EAE0CE;
+  border-radius: 12px;
+  font-size: 13.5px;
+  color: #3B342D;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.day-foot strong {
+  color: #1D1916;
+}
+
+/* Highlight Illustrations Grid */
+.spot-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+.spot-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  display: flex;
+  flex-direction: column;
+}
+
+.spot-img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  background: #EFEAE0;
+}
+
+.spot-body {
+  padding: 14px 16px 16px;
+}
+
+.spot-day {
+  display: inline-block;
+  font-size: 11.5px;
+  font-weight: 800;
+  color: var(--crimson);
+  background: var(--crimson-soft);
+  padding: 2px 9px;
+  border-radius: 999px;
+  margin-bottom: 6px;
+}
+
+.spot-body h3 {
+  margin: 0 0 6px;
+  font-size: 16.5px;
+  font-weight: 800;
+  color: #1F1C19;
+}
+
+.spot-body p {
+  margin: 0;
+  font-size: 13.8px;
+  color: var(--ink-soft);
+  line-height: 1.6;
+}
+
+/* Route Map Section */
+.map-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 12px;
+  box-shadow: var(--shadow);
+}
+
+.map-card img {
+  width: 100%;
+  border-radius: 12px;
+}
+
+.map-subgrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+  margin-top: 14px;
+}
+
+.map-inset {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 10px;
+  box-shadow: var(--shadow);
+}
+
+.map-inset img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* Hotels Section */
+.hotel-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+}
+
+.hotel-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 16px 18px;
+  box-shadow: var(--shadow);
+  border-top: 4px solid var(--jade);
+}
+
+.hotel-card--gz {
+  border-top-color: var(--gold);
+}
+
+.hotel-nights {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 800;
+  color: #155950;
+  background: var(--jade-soft);
+  padding: 3px 10px;
+  border-radius: 999px;
+  margin-bottom: 8px;
+}
+
+.hotel-card--gz .hotel-nights {
+  color: #824F11;
+  background: var(--gold-soft);
+}
+
+.hotel-card h3 {
+  margin: 0 0 8px;
+  font-size: 17px;
+  font-weight: 800;
+  color: #1F1C19;
+}
+
+.hotel-meta {
+  margin: 4px 0;
+  font-size: 14px;
+  color: var(--ink-soft);
+}
+
+.hotel-meta strong {
+  color: var(--ink);
+}
+
+/* Practical Tips */
+.tips-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+
+.tip-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 15px 16px;
+  box-shadow: var(--shadow);
+}
+
+.tip-card h3 {
+  margin: 0 0 8px;
+  font-size: 15.5px;
+  font-weight: 800;
+  color: #1E2B28;
+}
+
+.tip-card ul {
+  margin: 0;
+  padding-left: 18px;
+  color: var(--ink-soft);
+  font-size: 14px;
+}
+
+.tip-card li {
+  margin-bottom: 5px;
+}
+
+.tip-card li:last-child {
+  margin-bottom: 0;
+}
+
+/* Footer */
+.site-foot {
+  margin-top: 38px;
+  padding: 24px 18px;
+  text-align: center;
+  background: linear-gradient(135deg, #FBF2E6 0%, #EFF6F3 100%);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+}
+
+.site-foot .wish {
+  margin: 0;
+  font-size: 17px;
+  font-weight: 800;
+  color: #9E2E22;
+}
+
+.site-foot .wish-sub {
+  margin: 5px 0 0;
+  font-size: 14px;
+  color: var(--ink-soft);
+}
+
+/* Desktop & Tablet Responsive */
+@media (min-width: 720px) {
+  .hero-art {
+    height: 390px;
+  }
+
+  .hero-overlay {
+    margin-top: -72px;
+  }
+
+  .hero-card {
+    padding: 24px 32px 22px;
+  }
+
+  .wx-grid {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+
+  .wx-day--last {
+    grid-column: auto;
+  }
+
+  .spot-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .spot-card--wide {
+    grid-column: 1 / -1;
+    flex-direction: row;
+  }
+
+  .spot-card--wide .spot-img {
+    width: 52%;
+    aspect-ratio: auto;
+  }
+
+  .spot-card--wide .spot-body {
+    width: 48%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 22px 24px;
+  }
+
+  .map-subgrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .hotel-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .tips-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .tl li {
+    grid-template-columns: 110px 1fr;
+  }
+}
+
+@media print {
+  .hero-nav {
+    display: none;
+  }
+  .day-card, .spot-card, .hotel-card, .tip-card, .wx-box, .map-card {
+    box-shadow: none;
+    break-inside: avoid;
+  }
+}
